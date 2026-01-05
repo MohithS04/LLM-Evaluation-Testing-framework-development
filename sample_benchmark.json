@@ -1,0 +1,40 @@
+{
+  "name": "sample_benchmark",
+  "description": "Sample benchmark for testing the LLM Evaluation Framework",
+  "test_cases": [
+    {
+      "id": "sample_1",
+      "question": "What are the main risk factors for Fund A?",
+      "expected_answer": "The main risk factors include market volatility, liquidity risk, and credit risk.",
+      "expected_keywords": ["risk", "volatility", "liquidity", "market"],
+      "expected_sources": [],
+      "category": "risk_analysis",
+      "difficulty": "medium",
+      "metadata": {}
+    },
+    {
+      "id": "sample_2",
+      "question": "What is the investment strategy?",
+      "expected_answer": "The investment strategy focuses on long-term growth through diversified holdings.",
+      "expected_keywords": ["strategy", "investment", "growth", "diversified"],
+      "expected_sources": [],
+      "category": "strategy",
+      "difficulty": "easy",
+      "metadata": {}
+    },
+    {
+      "id": "sample_3",
+      "question": "What are the top holdings?",
+      "expected_answer": "The top holdings include technology stocks and financial services.",
+      "expected_keywords": ["holdings", "stocks", "technology"],
+      "expected_sources": [],
+      "category": "portfolio",
+      "difficulty": "medium",
+      "metadata": {}
+    }
+  ],
+  "metadata": {},
+  "created_at": "2024-01-01T12:00:00",
+  "updated_at": "2024-01-01T12:00:00"
+}
+
